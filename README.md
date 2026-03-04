@@ -1,5 +1,3 @@
-![Movie Recommendation System](image.png)
-
 # 🎬 Movie Recommendation System
 
 ![Movie Recommendation System](image.png)
